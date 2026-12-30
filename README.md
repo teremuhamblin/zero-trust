@@ -1,3 +1,5 @@
+![zero-trust](assets/banner.svg)
+
 ###### README.md >> markdown 
 
 # ZERO‑TRUST v1.6 🔐⚡
